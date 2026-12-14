@@ -1,0 +1,22 @@
+{
+  "n_real_ont_reads": 10,
+  "total_raw_samples": 1548931,
+  "raw_int16_mb": 3.1,
+  "vbz_delta_mb": 1.62,
+  "compression_ratio": 1.91,
+  "gpu_decomp_sec": 0.0047,
+  "gpu_decomp_msamples_s": 329.6,
+  "decomp_max_abs_err_pa": 0.0,
+  "ref_bases": 149439,
+  "n_blind_squiggle_queries": 95,
+  "query_events": 256,
+  "blind_mapping_hits": 94,
+  "blind_mapping_accuracy": 0.9895,
+  "mean_best_sdtw_cost": 0.3641,
+  "mean_second_sdtw_cost": 0.4948,
+  "gpu_sdtw_sec": 0.0524,
+  "gpu_gcups": 69.36,
+  "cpu_sdtw_abs_err": 9.53e-08,
+  "cpu_sdtw_pos_match": true,
+  "speedup_vs_cpu_python": 95537.0
+}

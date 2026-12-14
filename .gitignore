@@ -1,0 +1,5 @@
+*.bin
+squiggle-gpu
+data/
+__pycache__/
+*.pyc
