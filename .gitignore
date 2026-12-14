@@ -3,3 +3,4 @@ squiggle-gpu
 data/
 __pycache__/
 *.pyc
+squiggle_gpu
